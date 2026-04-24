@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Team Pro - Команда профессионалов</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Левая панель: Офис с агентами -->
+        <div class="office-panel">
+            <div class="office-header">
+                <h2>🏢 AI Team Office</h2>
+                <div class="status-indicator" id="systemStatus">
+                    <span class="status-dot"></span>
+                    <span>Готов к работе</span>
+                </div>
+            </div>
+
+            <!-- Офис с пиксельными агентами -->
+            <div class="office-space">
+                <!-- Planner -->
+                <div class="agent-workspace" id="agent-planner">
+                    <div class="agent-avatar planner">
+                        <div class="pixel-agent"></div>
+                    </div>
+                    <div class="agent-info">
+                        <div class="agent-name">Planner</div>
+                        <div class="agent-role">Senior Product Manager</div>
+                        <div class="agent-status">Ожидает задачу</div>
+                    </div>
+                    <div class="agent-progress">
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Architect -->
+                <div class="agent-workspace" id="agent-architect">
+                    <div class="agent-avatar architect">
+                        <div class="pixel-agent"></div>
+                    </div>
+                    <div class="agent-info">
+                        <div class="agent-name">Architect</div>
+                        <div class="agent-role">Lead System Architect</div>
+                        <div class="agent-status">Ожидает задачу</div>
+                    </div>
+                    <div class="agent-progress">
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Developer -->
+                <div class="agent-workspace" id="agent-developer">
+                    <div class="agent-avatar developer">
+                        <div class="pixel-agent"></div>
+                    </div>
+                    <div class="agent-info">
+                        <div class="agent-name">Developer</div>
+                        <div class="agent-role">Senior Full-Stack Developer</div>
+                        <div class="agent-status">Ожидает задачу</div>
+                    </div>
+                    <div class="agent-progress">
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Reviewer -->
+                <div class="agent-workspace" id="agent-reviewer">
+                    <div class="agent-avatar reviewer">
+                        <div class="pixel-agent"></div>
+                    </div>
+                    <div class="agent-info">
+                        <div class="agent-name">Reviewer</div>
+                        <div class="agent-role">Tech Lead / Code Reviewer</div>
+                        <div class="agent-status">Ожидает задачу</div>
+                    </div>
+                    <div class="agent-progress">
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Tester -->
+                <div class="agent-workspace" id="agent-tester">
+                    <div class="agent-avatar tester">
+                        <div class="pixel-agent"></div>
+                    </div>
+                    <div class="agent-info">
+                        <div class="agent-name">Tester</div>
+                        <div class="agent-role">QA Engineer / Test Architect</div>
+                        <div class="agent-status">Ожидает задачу</div>
+                    </div>
+                    <div class="agent-progress">
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Статистика проекта -->
+            <div class="project-stats">
+                <div class="stat-item">
+                    <div class="stat-label">Итерация</div>
+                    <div class="stat-value" id="currentIteration">0</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">Качество</div>
+                    <div class="stat-value" id="currentQuality">0%</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">Статус</div>
+                    <div class="stat-value" id="projectStatus">-</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Правая панель: Чат и управление -->
+        <div class="chat-panel">
+            <div class="chat-header">
+                <h2>💬 Чат с командой</h2>
+            </div>
+
+            <!-- Область чата -->
+            <div class="chat-messages" id="chatMessages">
+                <div class="system-message">
+                    <div class="message-icon">🤖</div>
+                    <div class="message-content">
+                        <div class="message-text">
+                            Привет! Я AI Team Pro - команда профессионалов для создания продакшен-приложений.
+                            <br><br>
+                            Опиши задачу, и мы создадим полноценное приложение с:
+                            <ul>
+                                <li>Продуманной архитектурой</li>
+                                <li>Чистым кодом</li>
+                                <li>Тестами</li>
+                                <li>Документацией</li>
+                                <li>Готовностью к продакшену</li>
+                            </ul>
+                            Мы не останавливаемся, пока не достигнем качества!
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Форма ввода -->
+            <div class="chat-input-container">
+                <textarea
+                    id="taskInput"
+                    placeholder="Опиши задачу детально... Например: 'Создай систему управления задачами с аутентификацией, REST API, веб-интерфейсом и мобильным приложением'"
+                    rows="4"
+                ></textarea>
+                <button id="startButton" class="btn-primary">
+                    🚀 Запустить команду
+                </button>
+                <button id="stopButton" class="btn-secondary" style="display: none;">
+                    ⏸️ Остановить
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

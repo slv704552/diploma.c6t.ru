@@ -1,0 +1,214 @@
+INFO:agents.api_helper:ClaudeAPI initialized: base_url=http://localhost:20128, model=kr/claude-sonnet-4.5
+INFO:__main__:Starting server on 0.0.0.0:5000
+ * Serving Flask app 'server'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.114:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:127.0.0.1 - - [24/Apr/2026 09:16:02] "GET /socket.io/?EIO=4&transport=polling&t=Ps-8OZK HTTP/1.1" 200 -
+INFO:__main__:Client connected
+INFO:werkzeug:127.0.0.1 - - [24/Apr/2026 09:16:02] "POST /socket.io/?EIO=4&transport=polling&t=Ps-8OeF&sid=FUY4b2VUIBE01PTCAAAA HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Apr/2026 09:16:02] "GET /socket.io/?EIO=4&transport=polling&t=Ps-8OeG&sid=FUY4b2VUIBE01PTCAAAA HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Apr/2026 09:16:02] "GET /socket.io/?EIO=4&transport=polling&t=Ps-8Oj9&sid=FUY4b2VUIBE01PTCAAAA HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Apr/2026 09:16:04] "GET /api/status HTTP/1.1" 200 -
+INFO:__main__:Starting task: Создай премиальный e-commerce сайт для бренда украшений ручной работы из ракушек и природных материалов.
+
+Название бренда: Sea Ear
+
+\U0001f3a8 ОБЩАЯ КОНЦЕПЦИЯ:
+Сайт должен передавать ощущение океана, глубины, спокойствия и эстетики природной роскоши.
+Это не просто интернет-магазин, а визуальная история: путь от океана к берегу.
+
+Стиль: luxury minimalism + editorial design + art direction уровня Aesop / Jacquemus / Loewe
+
+---
+
+\U0001f30a HERO / ПЕРВЫЙ ЭКРАН:
+- Полноэкранный immersive блок
+- Фон: реалистичный океан (в идеале WebGL / Three.js или имитация)
+- Плавные движения воды
+- Большой типографический логотип:
+  "Sea ear"
+- Подзаголовок:
+  "украшения с историей океана"
+- Эффект "погружения" при скролле
+- Кнопки-навигации (glass / blur стиль):
+  Коллекция / О бренде / Философия / Контакты
+
+---
+
+\U0001f9ed UX / СТРУКТУРА:
+1. Hero (океан)
+2. Переход "к берегу" (анимация)
+3. Манифест бренда
+4. Коллекция товаров
+5. О бренде
+6. Философия
+7. Instagram / галерея
+8. Подписка / контакты
+
+---
+
+\U0001fab6 ДИЗАЙН:
+Цвета:
+- глубокий синий (#0B2545)
+- бирюзовый
+- песочный
+- перламутровый
+- акцент: золото (#D4AF7A)
+
+Типографика:
+- заголовки: элегантный serif (Fraunces / Cormorant)
+- текст: современный sans-serif
+
+---
+
+\U0001f48e КОЛЛЕКЦИЯ (ТОВАРЫ):
+- карточки товаров как "объекты искусства"
+- крупные изображения
+- hover-анимации (приближение, свет)
+- название + материал + цена
+- кнопка "в корзину"
+
+Добавить:
+- быстрый просмотр (quick view)
+- анимация добавления в корзину
+
+---
+
+\U0001f32c\ufe0f АНИМАЦИИ:
+- плавные, медленные, премиальные
+- scroll-based storytelling
+- parallax
+- blur / fade transitions
+- микроанимации при наведении
+
+---
+
+\U0001f9e0 ВАЖНО:
+- избегать шаблонного e-commerce дизайна
+- ощущение "музея" или "галереи"
+- много воздуха (whitespace)
+- минимализм + эмоция
+
+---
+
+\U0001f4f1 АДАПТИВ:
+- идеальный mobile UX
+- мобильное меню fullscreen
+- оптимизация производительности
+
+---
+
+\u2699\ufe0f ТЕХНОЛОГИИ (если применимо):
+- React / Next.js
+- Three.js (опционально)
+- Tailwind или чистый CSS
+- плавная анимация (Framer Motion / GSAP)
+
+---
+
+\U0001f4ac ТОН:
+поэтичный, спокойный, эстетичный
+не перегруженный текстом
+
+---
+
+\U0001f3af ЦЕЛЬ:
+создать сайт, который выглядит как high-end бренд,
+и вызывает желание купить через эмоцию, а не через скидки
+
+---
+
+Добавь:
+- корзину
+- счётчик товаров
+- плавный скролл
+- кастомный курсор (для desktop)
+- preloader
+
+---
+
+Сделай результат максимально визуально дорогим, современным и уникальным.
+INFO:backend.engine_final:Event: project_start - \U0001f680 Начинаем проект: project_20260424_091611
+INFO:backend.engine_final:Event: decomposition_start - \U0001f9e9 Анализируем возможность разбиения на подзадачи...
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+INFO:anthropic._base_client:Retrying request to /v1/messages in 0.376780 seconds
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+INFO:anthropic._base_client:Retrying request to /v1/messages in 0.850660 seconds
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+ERROR:agents.api_helper:API error: Error code: 503
+WARNING:agents.api_helper:Retry 1/3 after 1s
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+INFO:anthropic._base_client:Retrying request to /v1/messages in 0.377423 seconds
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+INFO:anthropic._base_client:Retrying request to /v1/messages in 0.788592 seconds
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+ERROR:agents.api_helper:API error: Error code: 503
+WARNING:agents.api_helper:Retry 2/3 after 2s
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+INFO:anthropic._base_client:Retrying request to /v1/messages in 0.448490 seconds
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+INFO:anthropic._base_client:Retrying request to /v1/messages in 0.787888 seconds
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+ERROR:agents.api_helper:API error: Error code: 503
+ERROR:backend.task_decomposer:Error decomposing task: Error code: 503
+INFO:backend.engine_final:Event: research_start - \U0001f50d Команда исследует актуальную информацию...
+WARNING:backend.external_env:Tavily API key not set, using mock results
+INFO:backend.engine_final:Saved: projects\project_20260424_091611\00_research.txt
+INFO:backend.engine_final:Event: agent_start - \U0001f9e0 Alex Chen анализирует задачу с учётом прошлого опыта...
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+INFO:anthropic._base_client:Retrying request to /v1/messages in 0.482291 seconds
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+INFO:anthropic._base_client:Retrying request to /v1/messages in 0.938991 seconds
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+ERROR:agents.api_helper:API error: Error code: 503
+WARNING:agents.api_helper:Retry 1/3 after 1s
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+INFO:anthropic._base_client:Retrying request to /v1/messages in 0.466417 seconds
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+INFO:anthropic._base_client:Retrying request to /v1/messages in 0.848904 seconds
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+ERROR:agents.api_helper:API error: Error code: 503
+WARNING:agents.api_helper:Retry 2/3 after 2s
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+INFO:anthropic._base_client:Retrying request to /v1/messages in 0.477520 seconds
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+INFO:anthropic._base_client:Retrying request to /v1/messages in 0.838756 seconds
+INFO:httpx:HTTP Request: POST http://localhost:20128/v1/messages "HTTP/1.1 503 Service Unavailable"
+ERROR:agents.api_helper:API error: Error code: 503
+ERROR:backend.engine_final:Project error: Error code: 503
+Traceback (most recent call last):
+  File "C:\Bat\AI_TEAM_PRO\backend\engine_final.py", line 180, in run_project
+    plan = run_planner(full_context)
+  File "C:\Bat\AI_TEAM_PRO\agents\planner.py", line 98, in run_planner
+    return call_claude(prompt, SYSTEM_PROMPT, temperature=0.7)
+  File "C:\Bat\AI_TEAM_PRO\agents\api_helper.py", line 113, in call_claude
+    return api.call_with_retry(prompt, system_prompt, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Bat\AI_TEAM_PRO\agents\api_helper.py", line 68, in call_with_retry
+    return self.call(prompt, system_prompt, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Bat\AI_TEAM_PRO\agents\api_helper.py", line 50, in call
+    response = self.client.messages.create(**kwargs)
+  File "C:\Users\79884\AppData\Local\Programs\Python\Python313\Lib\site-packages\anthropic\_utils\_utils.py", line 268, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\79884\AppData\Local\Programs\Python\Python313\Lib\site-packages\anthropic\resources\messages\messages.py", line 991, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/v1/messages",
+        ^^^^^^^^^^^^^^^
+    ...<30 lines>...
+        stream_cls=Stream[RawMessageStreamEvent],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\79884\AppData\Local\Programs\Python\Python313\Lib\site-packages\anthropic\_base_client.py", line 1368, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\79884\AppData\Local\Programs\Python\Python313\Lib\site-packages\anthropic\_base_client.py", line 1141, in request
+    raise self._make_status_error_from_response(err.response) from None
+anthropic.InternalServerError: Error code: 503
+INFO:backend.engine_final:Event: project_error - \u274c Ошибка: Error code: 503

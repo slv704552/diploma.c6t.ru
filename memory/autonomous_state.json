@@ -1,0 +1,20 @@
+{
+  "enabled": false,
+  "projects_completed": 0,
+  "current_focus": "learning",
+  "skill_levels": {
+    "web_apps": 0.5,
+    "apis": 0.5,
+    "databases": 0.5,
+    "security": 0.5,
+    "testing": 0.5
+  },
+  "interests": [
+    "web development",
+    "api design",
+    "database optimization",
+    "security",
+    "testing strategies"
+  ],
+  "last_task_generated": null
+}

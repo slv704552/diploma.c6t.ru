@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Team Pro - Команда профессионалов</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Левая панель: Pixel Office с агентами -->
+        <div class="office-panel">
+            <div class="office-header">
+                <h2>🏢 AI Team Office</h2>
+                <div class="status-indicator" id="systemStatus">
+                    <span class="status-dot"></span>
+                    <span>Готов к работе</span>
+                </div>
+            </div>
+
+            <!-- Pixel Office Space -->
+            <div class="office-space">
+                <!-- Planner - Alex Chen -->
+                <div class="agent-workspace" id="agent-planner" data-agent="planner">
+                    <div class="agent-avatar planner">
+                        <div class="pixel-agent">
+                            <div class="body"></div>
+                            <div class="arms"></div>
+                        </div>
+                    </div>
+                    <div class="agent-info">
+                        <div class="agent-name">Alex Chen</div>
+                        <div class="agent-role">Senior Product Manager</div>
+                        <div class="agent-status">Ожидает задачу</div>
+                    </div>
+                    <div class="agent-progress">
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Architect - Sarah Martinez -->
+                <div class="agent-workspace" id="agent-architect" data-agent="architect">
+                    <div class="agent-avatar architect">
+                        <div class="pixel-agent">
+                            <div class="body"></div>
+                            <div class="arms"></div>
+                        </div>
+                    </div>
+                    <div class="agent-info">
+                        <div class="agent-name">Sarah Martinez</div>
+                        <div class="agent-role">Lead System Architect</div>
+                        <div class="agent-status">Ожидает задачу</div>
+                    </div>
+                    <div class="agent-progress">
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Developer - Mike Johnson -->
+                <div class="agent-workspace" id="agent-developer" data-agent="developer">
+                    <div class="agent-avatar developer">
+                        <div class="pixel-agent">
+                            <div class="body"></div>
+                            <div class="arms"></div>
+                        </div>
+                    </div>
+                    <div class="agent-info">
+                        <div class="agent-name">Mike Johnson</div>
+                        <div class="agent-role">Senior Full-Stack Developer</div>
+                        <div class="agent-status">Ожидает задачу</div>
+                    </div>
+                    <div class="agent-progress">
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Reviewer - Emma Wilson -->
+                <div class="agent-workspace" id="agent-reviewer" data-agent="reviewer">
+                    <div class="agent-avatar reviewer">
+                        <div class="pixel-agent">
+                            <div class="body"></div>
+                            <div class="arms"></div>
+                        </div>
+                    </div>
+                    <div class="agent-info">
+                        <div class="agent-name">Emma Wilson</div>
+                        <div class="agent-role">Tech Lead / Code Reviewer</div>
+                        <div class="agent-status">Ожидает задачу</div>
+                    </div>
+                    <div class="agent-progress">
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Tester - David Kim -->
+                <div class="agent-workspace" id="agent-tester" data-agent="tester">
+                    <div class="agent-avatar tester">
+                        <div class="pixel-agent">
+                            <div class="body"></div>
+                            <div class="arms"></div>
+                        </div>
+                    </div>
+                    <div class="agent-info">
+                        <div class="agent-name">David Kim</div>
+                        <div class="agent-role">QA Engineer / Test Architect</div>
+                        <div class="agent-status">Ожидает задачу</div>
+                    </div>
+                    <div class="agent-progress">
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Статистика проекта -->
+            <div class="project-stats">
+                <div class="stat-item">
+                    <div class="stat-label">Итерация</div>
+                    <div class="stat-value" id="currentIteration">0</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">Качество</div>
+                    <div class="stat-value" id="currentQuality">0%</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">Статус</div>
+                    <div class="stat-value" id="projectStatus">-</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Правая панель: Чат и управление -->
+        <div class="chat-panel">
+            <div class="chat-header">
+                <h2>💬 Чат с командой</h2>
+            </div>
+
+            <!-- Область чата -->
+            <div class="chat-messages" id="chatMessages">
+                <div class="system-message">
+                    <div class="message-icon">🤖</div>
+                    <div class="message-content">
+                        <div class="message-text">
+                            <strong>Добро пожаловать в AI Team Pro!</strong>
+                            <br><br>
+                            Мы - команда из 5 профессионалов:
+                            <ul>
+                                <li><strong>Alex Chen</strong> - Senior Product Manager (методичный, внимательный)</li>
+                                <li><strong>Sarah Martinez</strong> - Lead System Architect (визионер, защищает архитектуру)</li>
+                                <li><strong>Mike Johnson</strong> - Senior Full-Stack Developer (прагматик, любит простоту)</li>
+                                <li><strong>Emma Wilson</strong> - Tech Lead (перфекционист, строгая)</li>
+                                <li><strong>David Kim</strong> - QA Engineer (скептик, ищет баги)</li>
+                            </ul>
+                            <br>
+                            Мы обсуждаем решения, спорим, голосуем и приходим к консенсусу - как настоящая команда!
+                            <br><br>
+                            Опиши задачу детально, и мы создадим продакшен-приложение.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Форма ввода -->
+            <div class="chat-input-container">
+                <textarea
+                    id="taskInput"
+                    placeholder="Опиши задачу детально (минимум 50 символов)...
+
+Пример хорошей задачи:
+'Создай систему управления задачами с аутентификацией (JWT), REST API, веб-интерфейсом (React), PostgreSQL, Redis кэшированием, тестами, Docker и CI/CD'"
+                    rows="5"
+                ></textarea>
+                <button id="startButton" class="btn-primary">
+                    🚀 Запустить команду
+                </button>
+                <button id="stopButton" class="btn-secondary" style="display: none;">
+                    ⏸️ Остановить
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
